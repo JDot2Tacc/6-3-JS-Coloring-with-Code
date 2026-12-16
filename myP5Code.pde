@@ -7,23 +7,28 @@ void setup() {
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  fill(255,255,255);
+  fill(255,255,25);
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
   
   // The ground
   rect(0, 300, 400, 100);  
-
+fill(0,0,0);
   // The sun
   ellipse(80, 64, 100, 100);  
+  fill(255,25,0);
 
+ 
   // The snowman
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
-  
+  fill(0,0,0);
 
+strokeWeight(20)
+stroke(250,0,242);
+line(83,116,271,74);
 }
 
 //🟡Extra FUN Features Ms. Hall Added
